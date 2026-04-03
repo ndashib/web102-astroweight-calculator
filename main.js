@@ -29,7 +29,7 @@ function handleClickEvent(e) {
   let select = document.getElementById('planet')
   let userWeight = parseFloat(document.getElementById('user-input').value);
   let background = document.querySelector('.circle');
-   let btn = document.getElementById('button');
+  //  let btn = document.getElementById('button');
   let planetName = select.value;
   let planet = planets.find(p => p[0] === planetName);
   let gravity = planet[1];
@@ -58,7 +58,7 @@ return e
 
 } 
 function resetBackground(btnReset){
-   
+  //  making a change
 
 }
 
