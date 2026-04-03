@@ -4,12 +4,47 @@
 <head>
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://kit.fontawesome.com/718de6ea19.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-  <!-- Write your markup here  -->
+      
+ <div class="circle">
+    <section id="top">
+        <div class="title">
+          <h1>I am an Astro Weight Calculator</h1>
+        </div>
+   </section>
 
-  <script src="main.js" charset="utf-8"></script>
+   <section id="middle">
+    <div class="left">
+        <h3>Enter weight:</h3>
+      <div class="weight">
+        <input id="user-input" type="text" placeholder="weight(lbs)">
+      </div>
+      <hr>
+    </div>
+    <div class="right">
+        <h3>Select A Planet:</h3>
+      <div class="planet-container">
+        <select id="planet" name="planets" placeholder="name of planet">  
+        </select>
+      </div>
+        <hr>
+     </div>
+
+    </section>
+
+   <sectio id="bottom">
+      <div class="pop-up">
+        <h2 id="display">Input your <span style="color: rgb(213,77,71);">Weight</span> and select a <span style="color: rgb(213,77,71);">Planet</span></h2>
+        
+      </div>
+        <button id="button" onclick="handleClickEvent()"  >Calculate!</button>
+   </sectio>
+ </div>
+ <script src="main.js" charset="utf-8"></script>
 </body>
 
 </html>
